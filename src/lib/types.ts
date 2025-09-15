@@ -1,4 +1,3 @@
-import { LucideIcon } from "lucide-react";
 import { FC } from "react";
 
 export interface Slide {

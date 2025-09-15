@@ -1,3 +1,53 @@
+# Presentation AI
+
+<div style="display: flex; gap: 10px;">
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-1.png" width="45%"/>
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-2.png" width="45%"/>
+</div>
+<div style="display: flex; gap: 10px;">
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-3.png" width="45%"/>
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-4.png" width="45%"/>
+</div>
+<div style="display: flex; gap: 10px;">
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-5.png" width="45%"/>
+  <img src="https://images.brayancevallos.dev/presentation-ai/presentation-ai-6.png" width="45%"/>
+</div>
+
+First create enviroments .env
+
+```bash
+DATABASE_URL="postgresql://[username]:[password]@[host]:[port]/[nameDB]
+"
+
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=""
+CLERK_SECRET_KEY=""
+
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
+NEXT_PUBLIC_CLERK_SIGN_IN_FALLBACK_REDIRECT_URL=/
+NEXT_PUBLIC_CLERK_SIGN_UP_FALLBACK_REDIRECT_URL=/
+
+NEXT_PUBLIC_CLER_SIGN_IN_FORCE_REDIRECT_URL="/callback"
+NEXT_PUBLIC_CLER_SIGN_UP_FORCE_REDIRECT_URL="/callback"
+
+NEXT_PUBLIC_HOST_URL="http://localhost:3000"
+
+OPENAI_API_KEY=""
+
+LEMON_SQUEEZY_API_KEY=""
+LEMON_SQUEEZY_STORE_ID=""
+NEXT_PUBLIC_LEMON_SQUEEZY_API="https://api.lemonsqueezy.com/v1/"
+
+
+LEMON_SQUEEZY_VARIANT_ID=""
+LEMONSQUEEZY_WEBHOOK_SECRET="CREATE_YOUR_SECRET_HEBHOOK"
+NEXT_PUBLIC_LEMON_SQUEEZY_API="https://api.lemonsqueezy.com/v1"
+
+NEXT_PUBLIC_UPLOADCARE_PUBLIC_KEY=""
+```
+
+This is a based from [video](https://www.youtube.com/watch?v=kKa-AtjsmXQ)
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started

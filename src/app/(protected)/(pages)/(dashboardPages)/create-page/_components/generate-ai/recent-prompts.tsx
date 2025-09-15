@@ -9,10 +9,10 @@ import { motion } from "framer-motion";
 import { toast } from "sonner";
 export default function RecentPrompts() {
   const { prompts, setPage } = usePromptStore();
+  const { addMultipleOutlines, setCurrentAIPrompt } = useCreateAIStore();
 
   const handleEdit = (id: string) => {
     const promtp = prompts.find((v) => v.id == id);
-    const { addMultipleOutlines, setCurrentAIPrompt } = useCreateAIStore();
     if (promtp) {
       setPage("create-ai");
       addMultipleOutlines(promtp.outlines);
